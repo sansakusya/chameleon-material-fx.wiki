@@ -1,3 +1,7 @@
-# Chameleon Material FX 日本語ドキュメント
+# Chameleon Material FX Wiki
+
+カメレオンマテリアルFXのwiki。
+
+※編集中のページも含みますのであしからず。
 
 ## 目次
