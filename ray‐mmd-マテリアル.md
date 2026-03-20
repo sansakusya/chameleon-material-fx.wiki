@@ -34,12 +34,6 @@
 
 `skin01_*.fx` を割り当てた材質は、コントローラーの `skin01H/skin01S/skin01V` で色が変わります。
 
-| マテリアル名 | 説明 | 
-| :--- | :--- | 
-| skin | Skinマテリアル |
-| hair | Hairマテリアル |
-| eye | Eyeマテリアル | 
-
 | 制御軸 | 説明 | 
 | :--- | :--- | 
 | H | (Hue / 色相) 色相を調整します。スライダーを動かすことで、色が「赤→黄→緑→青→紫→赤」に変化します。 |
@@ -47,12 +41,14 @@
 | V | (Value / 明度) 色の明るさを調整します。 [0.0：真っ暗 ~ 1.0：非常に明るい] | 
 
 ## ClearCoatフォルダ
+プラスチックや車の塗装の様な透明な層を表現するマテリアル。
 | clearcort[識別番号]_color.fx | clearcortNT[識別番号]_color.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
 
 
 ## Clothフォルダ
+布表現のマテリアル。
 | cloth[識別番号]_color_normal.fx | cloth[識別番号]_color_rough.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
@@ -64,6 +60,7 @@
 | ![](image.png) | ![](image.png) |
 
 ## Crystalフォルダ
+透過ガラスのマテリアル。
 | crystal[識別番号]_color_clear.fx | crystal[識別番号]_color_rough.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
@@ -71,16 +68,19 @@
 | ![](image.png) | ![](image.png) |
 
 ## Emissiveフォルダ
+発光体表現のマテリアル。
 | emissive[識別番号]_color.fx | emissiveNT[識別番号]_color.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
 
 ## Eyeフォルダ
+瞳向けのマテリアル。
 | eye[識別番号]_color.fx | eyeNT[識別番号]_color.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
 
 ## Hairフォルダ
+髪の毛向けのマテリアル。
 | hair[識別番号]_color_matte.fx | hair[識別番号]_color_normal.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
@@ -90,6 +90,7 @@
 | ![](image.png) | ![](image.png) |
 
 ## Metalフォルダ
+金属向けのマテリアル。
 | metal[識別番号]_color_matte.fx | metal[識別番号]_color_normal.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
@@ -99,11 +100,13 @@
 | ![](image.png) | ![](image.png) |
 
 ## Mouthフォルダ
+口・舌向けのマテリアル。
 | mouth[識別番号]_color.fx | mouthNT[識別番号]_color.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
 
 ## Skinフォルダ
+肌向けのマテリアル。
 | skin[識別番号]_color.fx | skin[識別番号]_color_wet.fx |
 | :--- | :--- | 
 | ![](image.png) | ![](image.png) |
