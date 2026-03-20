@@ -90,7 +90,24 @@
 | ![](image.png) | ![](image.png) |
 
 ## Metalフォルダ
+| metal[識別番号]_color_matte.fx | metal[識別番号]_color_normal.fx |
+| :--- | :--- | 
+| ![](image.png) | ![](image.png) |
+| metal[識別番号]_color_smooth.fx | metalNT[識別番号]_color_matte.fx |
+| ![](image.png) | ![](image.png) |
+| metalNT[識別番号]_color_normal.fx | metalNT[識別番号]_color_smooth.fx |
+| ![](image.png) | ![](image.png) |
 
 ## Mouthフォルダ
+| mouth[識別番号]_color.fx | mouthNT[識別番号]_color.fx |
+| :--- | :--- | 
+| ![](image.png) | ![](image.png) |
 
 ## Skinフォルダ
+| skin[識別番号]_color.fx | skin[識別番号]_color_wet.fx |
+| :--- | :--- | 
+| ![](image.png) | ![](image.png) |
+| skin[識別番号]_color_wet+.fx | skinNT[識別番号]_color.fx |
+| ![](image.png) | ![](image.png) |
+| skinNT[識別番号]_color_wet.fx | skinNT[識別番号]_color_wet+.fx |
+| ![](image.png) | ![](image.png) |
