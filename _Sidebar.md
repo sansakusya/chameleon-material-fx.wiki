@@ -1,16 +1,15 @@
 ## [Home](Home)
 
 ### 🚀 はじめる
-* [インストールガイド](Installation)
+* [導入手順](Installation)
 * [クイックスタート](Quick-Start)
 
 ### 📖 チュートリアル
-* [色の変え方の基本](Basic-Usage)
-* [特定モデルでの実践例](Tutorial-Case-Study) 
+* [使い方の基本](Basic-Usage)
 
 ### 🛠 詳細リファレンス
-* [パラメータ仕様(HSV)](Param-HSV)
-* [パラメータ仕様(RGB)](Param-RGB)
+* [コントローラー操作解説](Reference-Controller)
+* [ファイル・材質構成一覧](Reference-File)
 
 ### ❓ その他
 * [よくある質問(FAQ)](FAQ)

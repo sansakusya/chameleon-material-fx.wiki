@@ -1,0 +1,24 @@
+# 導入手順 (Installation)
+
+カメレオンマテリアルFXをダウンロードし、各シェーダーのフォルダへ配置する手順を解説します。
+
+## 1. ダウンロード
+GitHubリポジトリの [Releasesページ](https://github.com/sakusya/chameleon-material-fx/releases) から最新版をダウンロードしてください。
+
+* **ray-mmdユーザー**: `Chameleon_Material_FX_for_ray-mmd.zip`
+* **sdPBRユーザー**: `Chameleon_Material_FX_for_sdPBR.zip`
+
+## 2. ファイルの配置
+ダウンロードしたZIPファイルを解凍し、中身を各シェーダーの指定フォルダへ移動します。
+`Chameleon_HSV` および `Chameleon_RGB` フォルダを丸ごとコピーしてください。
+
+### 【ray-mmd の場合】
+配置先: `ray-mmd` > `Materials` > **ここへ配置**
+
+### 【sdPBR の場合】
+配置先: `sdPBR` > `material` > **ここへ配置**
+
+---
+
+## 3. 次のステップ
+導入が完了したら、[使い方の基本 (Basic-Usage)](Basic-Usage) へ進み、実際にモデルへ適用してみましょう。
