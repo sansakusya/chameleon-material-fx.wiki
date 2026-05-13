@@ -21,4 +21,4 @@ GitHubリポジトリの [Releasesページ](https://github.com/sakusya/chameleo
 ---
 
 ## 3. 次のステップ
-導入が完了したら、[使い方の基本 (Basic-Usage)](Basic-Usage) へ進み、実際にモデルへ適用してみましょう。
+導入が完了したら、[使い方の基本 (Basic-Usage)](2_1_Basic-Usage) へ進み、実際にモデルへ適用してみましょう。

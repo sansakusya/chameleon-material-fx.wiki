@@ -1,6 +1,6 @@
 # Chameleon Material FX Wiki
 
-カメレオンマテリアルFXのwiki。
+カメレオンマテリアルFXのwiki
 
 ## 概要
 
