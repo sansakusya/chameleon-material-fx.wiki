@@ -5,8 +5,8 @@
 ---
 
 ## 🎨 プレビュー
-> > ![Sample Image](https://via.placeholder.com/800x400.png?text=Showcase+Image+of+Chameleon+Material+FX)
-> *スライダー操作一つで、肌、髪、服、瞳のあらゆる質感を自在にコントロール可能。*
+> > ![Sample GIF](https://github.com/sansakusya/chameleon-material-fx/images/preview.gif)
+> *スライダー操作一つで、肌、髪、瞳など、あらゆる質感を自在にコントロール可能。*
 
 ---
 
