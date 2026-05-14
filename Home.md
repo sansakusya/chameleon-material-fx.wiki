@@ -5,7 +5,7 @@
 ---
 
 ## 🎨 プレビュー
-> > ![Sample GIF](https://github.com/sansakusya/chameleon-material-fx/images/preview.gif)
+> > ![Sample GIF](https://github.com/sansakusya/chameleon-material-fx/blob/main/images/preview.gif)
 > *スライダー操作一つで、肌、髪、瞳など、あらゆる質感を自在にコントロール可能。*
 
 ---
