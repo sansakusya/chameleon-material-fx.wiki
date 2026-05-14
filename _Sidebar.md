@@ -8,7 +8,7 @@
 
 ### 詳細リファレンス
 * [コントローラー操作解説](3_1_Reference-Controller)
-* [ファイル・材質構成一覧](3_2_Reference-File)
+* [ファイル・材質構成一覧](3_2_Reference-Files)
 
 ### その他
 * [よくある質問(FAQ)](4_1_FAQ)
