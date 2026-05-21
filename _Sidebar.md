@@ -4,7 +4,8 @@
 * [導入手順](1_1_Installation)
 
 ### チュートリアル
-* [使い方の基本](2_1_Basic-Usage)
+* [使い方の基本(ray-mmd)](2_1_Basic-Usage)
+* [使い方の基本(sdPBR)](2_2_Basic-Usage-sdPBR)
 
 ### 詳細リファレンス
 * [コントローラー操作解説](3_1_Reference-Controller)
