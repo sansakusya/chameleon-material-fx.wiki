@@ -10,13 +10,14 @@ GitHubリポジトリの [Releasesページ](https://github.com/sakusya/chameleo
 
 ## 2. ファイルの配置
 ダウンロードしたZIPファイルを解凍し、中身を各シェーダーの指定フォルダへ移動します。
-`Chameleon_HSV` および `Chameleon_RGB` フォルダを丸ごとコピーしてください。
 
 ### 【ray-mmd の場合】
+配置するファイル：解凍した`Chameleon_HSV`フォルダ、`Chameleon_RGB`フォルダ
 配置先: `ray-mmd` > `Materials` > **ここへ配置**
 
 ### 【sdPBR の場合】
-配置先: `sdPBR` > `material` > **ここへ配置**
+配置するファイル：解凍した`material_Chameleon_HSV`フォルダ、`material_Chameleon_RGB`フォルダを
+配置先: `sdPBR` > **ここへ配置**
 
 ---
 
