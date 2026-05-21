@@ -13,10 +13,12 @@ GitHubリポジトリの [Releasesページ](https://github.com/sakusya/chameleo
 
 ### 【ray-mmd の場合】
 配置するファイル：解凍した`Chameleon_HSV`フォルダ、`Chameleon_RGB`フォルダ
+
 配置先: `ray-mmd` > `Materials` > **ここへ配置**
 
 ### 【sdPBR の場合】
-配置するファイル：解凍した`material_Chameleon_HSV`フォルダ、`material_Chameleon_RGB`フォルダを
+配置するファイル：解凍した`material_Chameleon_HSV`フォルダ、`material_Chameleon_RGB`フォルダ
+
 配置先: `sdPBR` > **ここへ配置**
 
 ---
