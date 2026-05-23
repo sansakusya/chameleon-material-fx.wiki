@@ -45,5 +45,11 @@
 ---
 
 ## 関連リファレンス
-* 実際の割り当て手順については [使い方の基本 (Basic-Usage)](2_1_Basic-Usage) を参照してください。
+* 実際の割り当て手順については 
+  
+  [使い方の基本(ray-mmd)](2_1_Basic-Usage-ray-mmd) 
+
+  [使い方の基本(sdPBR)](2_2_Basic-Usage-sdPBR) 
+  
+  を参照してください。
 * 各フォルダ内のファイル構成については [ファイル・材質構成一覧 (Reference-Files)](3_2_Reference-Files) を参照してください。
