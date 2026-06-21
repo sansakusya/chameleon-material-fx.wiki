@@ -3,7 +3,7 @@
 カメレオンマテリアルFXをダウンロードし、各シェーダーのフォルダへ配置する手順を解説します。
 
 ## 1. ダウンロード
-GitHubリポジトリの [Releasesページ](https://github.com/sakusya/chameleon-material-fx/releases) から最新版をダウンロードしてください。
+GitHubリポジトリの [Releasesページ](https://github.com/sansakusya/chameleon-material-fx/releases) から最新版をダウンロードしてください。
 
 * **ray-mmdユーザー**: `Chameleon_Material_FX_for_ray-mmd.zip`
 * **sdPBRユーザー**: `Chameleon_Material_FX_for_sdPBR.zip`
